@@ -109,6 +109,7 @@ StatusTrayWindow::StatusTrayWindow(SanePreferences* preferences, QObject* parent
           &StatusTrayWindow::statsRequested);
 
   quitAction = menu->addAction(tr("Quit"));
+  quitAction->setVisible(false);  // Hide easy exit via tray menu
   connect(quitAction, &QAction::triggered, this, &StatusTrayWindow::quitRequested);
 }
 
